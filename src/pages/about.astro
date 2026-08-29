@@ -1,0 +1,64 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { site } from "../data/site";
+---
+
+<Layout
+  title={`About — ${site.name}`}
+  description="[SHORT BIO] Placeholder about-page description. Replace this with a short line about who you are."
+>
+  <div class="page">
+    <header class="editorial">
+      <p class="eyebrow">About</p>
+      <h1 class="display">This is who I am.</h1>
+      <p>
+        [SHORT BIO] Longer placeholder paragraph for a short biography. Write
+        who you are, what you care about, and how you want to be understood.
+        Keep this easy to replace — this is not real personal information.
+      </p>
+    </header>
+
+    <section class="block" aria-labelledby="background-heading">
+      <h2 id="background-heading">Background</h2>
+      <p>
+        [PLACEHOLDER] Section for background. Replace with where you come from,
+        what shaped you, or the path that led here. Do not leave invented
+        facts — write your own.
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="focus-heading">
+      <h2 id="focus-heading">Current focus</h2>
+      <p>
+        [CURRENT FOCUS] Section for what you are focused on now. Replace with
+        the work, practice, or question that currently has your attention.
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="goals-heading">
+      <h2 id="goals-heading">Goals</h2>
+      <p>
+        [YOUR GOAL] Section for what you want to accomplish. Replace with the
+        direction you are moving in — outcomes, standards, or a longer-term
+        aim.
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="philosophy-heading">
+      <h2 id="philosophy-heading">Philosophy</h2>
+      <p>
+        [PLACEHOLDER] Section for beliefs and principles. Replace with how you
+        think about work, life, or the standard you hold yourself to.
+      </p>
+    </section>
+  </div>
+
+  <section class="band" aria-labelledby="about-follow-heading">
+    <div class="band-inner">
+      <h2 id="about-follow-heading">Follow the journey.</h2>
+      <a class="text-link text-link-red" href={site.instagramUrl}
+        >Instagram →</a
+      >
+    </div>
+  </section>
+</Layout>

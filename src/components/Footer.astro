@@ -1,0 +1,16 @@
+---
+import { site } from "../data/site";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>
+      {site.name} · © {year}
+    </p>
+    <p>
+      <a href={site.instagramUrl}>Instagram</a>
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,24 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { site } from "../data/site";
+---
+
+<Layout
+  title={`Instagram — ${site.name}`}
+  description="Follow on Instagram. Replace this placeholder description after adding your real handle."
+>
+  <div class="page">
+    <section class="instagram-page" aria-labelledby="ig-heading">
+      <p class="eyebrow">Instagram</p>
+      <h1 id="ig-heading" class="display">Follow me.</h1>
+      <p>
+        Follow my journey, ideas, projects, and whatever I am currently working
+        on.
+      </p>
+      <span class="handle">{site.instagramHandle}</span>
+      <a class="cta-large" href={site.instagramUrl}>
+        Follow on Instagram →
+      </a>
+    </section>
+  </div>
+</Layout>
